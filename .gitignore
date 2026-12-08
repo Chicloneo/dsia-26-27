@@ -24,4 +24,7 @@ node_modules/
 # Notas y guías privadas del profesor (no publicar)
 sesiones/
 
+# Correcciones con notas de alumnos (no publicar)
+proyectos/**/correccion_*.csv
+
 proyectos/proyecto_i/futbol/datos/*
